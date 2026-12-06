@@ -1,0 +1,67 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# AI Models & Local Media (keep 256GB SSD & repo clean)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mlpackage
+*.mlmodel
+models_weights/
+storage/
+!storage/.gitkeep
+sample_videos/
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Logs
+logs/
+*.log
+
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/build/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+**/android/.gradle/
+**/android/local.properties
+*.iml
+
+# macOS & IDEs
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
